@@ -1,0 +1,40 @@
+{
+  "parameters": {
+    "baseline": 1534.2251768925773,
+    "fitness_gain": 0.7776010130109606,
+    "fatigue_gain": 2.032861482812094,
+    "fitness_tau": 42.40231287972506,
+    "fatigue_tau": 5.300884815159575
+  },
+  "training_runs": 23,
+  "holdout_runs": 6,
+  "holdout_mape_percent": 1.9305537784435107,
+  "holdout_mae_seconds": 15.653358021887888,
+  "optimizer_cost": 1300.2630253042657,
+  "optimizer_success": true,
+  "jacobian_condition_number": 10763.318174380338,
+  "training_residual_std_seconds": 10.872245838515383,
+  "seed": 42,
+  "data_source": "synthetic demonstration",
+  "simulated_races": 10000,
+  "taper_comparison": {
+    "taper_10d": {
+      "predicted_5k_seconds": 903.0320526658693,
+      "median_finish_minutes": 150.62582558910157,
+      "finish_90pct_interval_minutes": [
+        146.98976768520916,
+        154.83879528594505
+      ]
+    },
+    "taper_14d": {
+      "predicted_5k_seconds": 919.5677414001054,
+      "median_finish_minutes": 153.31113946212838,
+      "finish_90pct_interval_minutes": [
+        149.67508155823595,
+        157.52410915897184
+      ]
+    },
+    "paired_median_10d_minus_14d_minutes": -2.685313873026826,
+    "uncertainty": "training residual and race noise only; fixed fitted parameters; shared noise across tapers"
+  }
+}
