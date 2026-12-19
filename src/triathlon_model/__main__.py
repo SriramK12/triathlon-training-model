@@ -14,14 +14,14 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("results"))
     args = parser.parse_args()
     if bool(args.training) != bool(args.runs):
-        parser.error("provide both --training and --runs, or neither for synthetic data")
+        parser.error("provide both --training and --runs, or neither for demo data")
     log, runs = ((pd.read_csv(args.training), pd.read_csv(args.runs)) if args.training else demo_data(args.seed))
     load = training_load(log)
     params, evaluation, report = fit_model(load, runs)
     train = evaluation[evaluation.split == "train"]
     residuals = train.seconds_5k - train.predicted_seconds
     races, taper = race_simulations(load, params, residuals, args.races, args.seed)
-    report.update({"seed": args.seed, "data_source": "user CSV" if args.training else "synthetic demonstration",
+    report.update({"seed": args.seed, "data_source": "user CSV" if args.training else "demo data",
                    "simulated_races": args.races, "taper_comparison": taper})
     args.output.mkdir(parents=True, exist_ok=True)
     log.to_csv(args.output / "training.csv", index=False)

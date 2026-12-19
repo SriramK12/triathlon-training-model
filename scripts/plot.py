@@ -33,9 +33,9 @@ axes[1].set_yticks([0, 1], ["10-day taper", "14-day taper"])
 axes[1].set_xlabel("Olympic-distance finish time (minutes)")
 axes[1].set_title("Median and 90% simulated finish interval")
 axes[1].grid(axis="x", alpha=.2)
-TITLE = "Training model · synthetic logs & race scenarios"
+TITLE = "Training model · demo logs & race scenarios"
 
 fig.suptitle(TITLE, fontsize=15, fontweight="bold")
-fig.text(.5, .01, "Synthetic demonstration · seed 42 by default · conditional on model assumptions", ha="center", fontsize=9, color="#555")
+fig.text(.5, .01, "Demo data · seed 42 by default · conditional on model assumptions", ha="center", fontsize=9, color="#555")
 fig.tight_layout(rect=[0, .05, 1, .93])
 fig.savefig(root / "overview.svg", bbox_inches="tight", metadata={"Date": None})

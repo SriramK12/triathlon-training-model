@@ -2,7 +2,7 @@
 
 A fitness-fatigue impulse-response model with nonlinear least-squares fitting, chronological held-out 5 km runs, and Monte Carlo comparisons of 10-day and 14-day taper schedules.
 
-![Synthetic training and taper experiment](examples/seed42/overview.svg)
+![Demo training and taper experiment](examples/seed42/overview.svg)
 
 ## Run it
 
@@ -31,7 +31,7 @@ Both taper schedules project to the **same race day**, fourteen days after the l
 
 Race simulation draws centered training residuals and weather noise, scales a nominal 30-minute swim / 75-minute bike / 50-minute run, and adds stochastic transitions. Both schedules share the same random draws. The transfer from relative 5 km performance to all three sports is explicitly an illustrative assumption.
 
-## Seed 42 synthetic demonstration
+## Seed 42 demo data
 
 | Metric | Value |
 | --- | ---: |
@@ -64,6 +64,6 @@ The CLI saves training input, run evaluation, simulated finish times, and the JS
 
 ## Scope
 
-Bundled logs and run times are **synthetic**, generated from the same family of model used for fitting. Good synthetic holdout error is a software demonstration, not evidence of performance on real training histories. No Garmin, personal health data, or original resume project data are included. The model ignores injuries, weather during time trials, sport-specific adaptation, course differences, taper adherence, and uncertainty in the fitted parameters. It does not reproduce historical resume claims or provide a validated coaching prescription.
+Bundled demo logs and run times are generated from the same family of model used for fitting. Good demo holdout error is a software demonstration, not evidence of performance on real training histories. No Garmin, personal health data, or original resume project data are included. The model ignores injuries, weather during time trials, sport-specific adaptation, course differences, taper adherence, and uncertainty in the fitted parameters. It does not reproduce historical resume claims or provide a validated coaching prescription.
 
-Tests verify known impulse responses, exclusion of same-day training, holdout isolation, improvement over a constant baseline on synthetic data, input validation, and simulation reproducibility.
+Tests verify known impulse responses, exclusion of same-day training, holdout isolation, improvement over a constant baseline on demo data, input validation, and simulation reproducibility.

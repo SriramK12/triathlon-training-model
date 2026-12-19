@@ -511,10 +511,10 @@ L 768.826873 233.08
    </g>
   </g>
   <g id="text_29">
-   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle" x="391.943125" y="18.597656" transform="rotate(-0 391.943125 18.597656)">Training model · synthetic logs &amp; race scenarios</text>
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle" x="391.943125" y="18.597656" transform="rotate(-0 391.943125 18.597656)">Training model · demo logs &amp; race scenarios</text>
   </g>
   <g id="text_30">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="391.943125" y="286.56" transform="rotate(-0 391.943125 286.56)">Synthetic demonstration · seed 42 by default · conditional on model assumptions</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="391.943125" y="286.56" transform="rotate(-0 391.943125 286.56)">Demo data · seed 42 by default · conditional on model assumptions</text>
   </g>
  </g>
  <defs>

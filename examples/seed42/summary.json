@@ -15,7 +15,7 @@
   "jacobian_condition_number": 10763.318174380338,
   "training_residual_std_seconds": 10.872245838515383,
   "seed": 42,
-  "data_source": "synthetic demonstration",
+  "data_source": "demo data",
   "simulated_races": 10000,
   "taper_comparison": {
     "taper_10d": {
